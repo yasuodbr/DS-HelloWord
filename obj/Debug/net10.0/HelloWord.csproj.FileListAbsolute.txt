@@ -1,0 +1,14 @@
+D:\Vitor\2DS\DS\HelloWord\bin\Debug\net10.0\HelloWord.exe
+D:\Vitor\2DS\DS\HelloWord\bin\Debug\net10.0\HelloWord.deps.json
+D:\Vitor\2DS\DS\HelloWord\bin\Debug\net10.0\HelloWord.runtimeconfig.json
+D:\Vitor\2DS\DS\HelloWord\bin\Debug\net10.0\HelloWord.dll
+D:\Vitor\2DS\DS\HelloWord\bin\Debug\net10.0\HelloWord.pdb
+D:\Vitor\2DS\DS\HelloWord\obj\Debug\net10.0\HelloWord.GeneratedMSBuildEditorConfig.editorconfig
+D:\Vitor\2DS\DS\HelloWord\obj\Debug\net10.0\HelloWord.AssemblyInfoInputs.cache
+D:\Vitor\2DS\DS\HelloWord\obj\Debug\net10.0\HelloWord.AssemblyInfo.cs
+D:\Vitor\2DS\DS\HelloWord\obj\Debug\net10.0\HelloWord.csproj.CoreCompileInputs.cache
+D:\Vitor\2DS\DS\HelloWord\obj\Debug\net10.0\HelloWord.dll
+D:\Vitor\2DS\DS\HelloWord\obj\Debug\net10.0\refint\HelloWord.dll
+D:\Vitor\2DS\DS\HelloWord\obj\Debug\net10.0\HelloWord.pdb
+D:\Vitor\2DS\DS\HelloWord\obj\Debug\net10.0\HelloWord.genruntimeconfig.cache
+D:\Vitor\2DS\DS\HelloWord\obj\Debug\net10.0\ref\HelloWord.dll
